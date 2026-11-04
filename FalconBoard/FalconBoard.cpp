@@ -2350,7 +2350,7 @@ void FalconBoard::on_actionAbout_triggered()
     QMessageBox::about(this, tr("About FalconBoard"),
         tr("Open source Whiteboard/blackboard application")+
             tr("<p>Version ") + sVersion + QString("</p>")+
-            tr("<p>© A. Sólyom (2020-22)</p><br>"
+            tr("<p>© A. Sólyom (2020-27)</p><br>"
             "<p>https://github.com/solyoma/FalconBoard</p>"
             "<p>Based on Qt's <b>Scribble</b> example.</p>"
             "<p>QuadTree code from <b>https://github.com/pvigier/Quadtree</b>"));
