@@ -210,15 +210,28 @@
       <string>Language</string>
      </property>
     </widget>
+    <widget class="QMenu" name="menuPaper">
+     <property name="title">
+      <string>Paper</string>
+     </property>
+     <addaction name="actionLimitPaperWidth"/>
+     <addaction name="actionPrintLeftColumnOnly"/>
+     <addaction name="separator"/>
+     <addaction name="actionShowPageGuides"/>
+     <addaction name="actionShowGrid"/>
+    </widget>
+    <widget class="QMenu" name="menuType_Here">
+     <property name="title">
+      <string>Type Here</string>
+     </property>
+    </widget>
     <addaction name="menu_Mode"/>
-    <addaction name="actionLimitPaperWidth"/>
+    <addaction name="menuPaper"/>
     <addaction name="actionLeftMargin"/>
-    <addaction name="actionShowGrid"/>
-    <addaction name="menuGrid"/>
-    <addaction name="actionShowPageGuides"/>
     <addaction name="actionAutocorrectTolerance"/>
     <addaction name="separator"/>
     <addaction name="actionDefinePenColors"/>
+    <addaction name="menuGrid"/>
     <addaction name="actionScreenshotTransparency"/>
     <addaction name="separator"/>
     <addaction name="actionLoadBackground"/>
@@ -231,6 +244,7 @@
     <addaction name="separator"/>
     <addaction name="actionLanguages"/>
     <addaction name="separator"/>
+    <addaction name="menuType_Here"/>
    </widget>
    <addaction name="menu_File"/>
    <addaction name="menu_Edit"/>
@@ -591,7 +605,7 @@
     <bool>true</bool>
    </property>
    <property name="checked">
-    <bool>false</bool>
+    <bool>true</bool>
    </property>
    <property name="text">
     <string>Autosave Data</string>
@@ -653,6 +667,9 @@
   </action>
   <action name="actionShowPageGuides">
    <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
     <bool>true</bool>
    </property>
    <property name="text">
@@ -1045,7 +1062,7 @@
     <string>Keep Changed</string>
    </property>
    <property name="toolTip">
-    <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Do not ask to save data, but&lt;/p&gt;&lt;p&gt;keep it for later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Do not ask to save data, but&lt;br/&gt;keep it for later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
    </property>
   </action>
   <action name="actionLeftMargin">
@@ -1057,6 +1074,23 @@
    </property>
    <property name="text">
     <string>Show left margin</string>
+   </property>
+  </action>
+  <action name="actionPrintLeftColumnOnly">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>true</bool>
+   </property>
+   <property name="text">
+    <string>Print left column onl&amp;y</string>
+   </property>
+   <property name="toolTip">
+    <string>When checked content to the right of the first
+column is saved, but not printed or exported as
+PDF. Otherwise horizontal pages are printed after 
+each other.</string>
    </property>
   </action>
  </widget>
