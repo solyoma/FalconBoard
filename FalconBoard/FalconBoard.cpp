@@ -94,7 +94,7 @@ void FalconBoard::_RemoveMenus()
                                                     // 4:   separator
     pMenu->removeAction(pMenu->actions()[3]);       // 3: Auto correct tolerance
                                                     // 2: show left margin
-    pMenu->removeAction(pMenu->actions()[1]);       // 1: Paper
+                                                    // 1: Paper
                                                     // 0: mode
 
 	// options/Paper menu
