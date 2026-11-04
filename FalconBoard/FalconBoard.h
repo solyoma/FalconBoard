@@ -87,8 +87,10 @@ public slots:
 	void slotGridSpacingChanged(int val);
 	void slotGridSpacingEditingFinished();
 	void SlotDisplaySnapshotterRunning(bool on);
+#ifndef _VIEWER
 	void SlotGetArrowFlags(ArrowFlags& out);
 	void SlotGetActAlpha(int& alpha);	// 0.. 100
+#endif 
 
 private slots:
 	void on_actionLeftMargin_triggered();
@@ -299,12 +301,13 @@ private:
 	DrawArea * _drawArea;
 	QSpinBox * _psbPenWidth = nullptr;	// put on toolbar
 	QSpinBox * _psbPenAlpha = nullptr;	// put on toolbar
+#ifndef _VIEWER
 	QCheckBox* _psbUseLineArrow = nullptr;
 				// these 3 are icon based:
 	QComboBox* _psbLineStyleCombo = nullptr;
 	QComboBox* _psbEndArrowCombo = nullptr;
 	QComboBox* _psbStartArrowCombo = nullptr;
-
+#endif
 	QSpinBox * _psbGridSpacing = nullptr;	// - " -
 	QCheckBox* _pChkGridOn = nullptr;
 	QTabBar  * _pTabs = nullptr;

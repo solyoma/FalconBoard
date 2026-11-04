@@ -37,9 +37,9 @@ const QString keyName = "FalconBoardKey";
         const QString pipeName = "FalconBoardPipe-debug";
     #endif
 #else
-const QString appName = "FalconBoardViewer.exe";
-const QString keyName = "FalconBoardViewerKey";
-const QString pipeName = "FalconBoardViewerPipe";
+    const QString appName = "FalconBoardViewer.exe";
+    const QString keyName = "FalconBoardViewerKey";
+    const QString pipeName = "FalconBoardViewerPipe";
 #endif
 const QString fileExtension = ".mwb";
 
@@ -819,6 +819,7 @@ void FalconBoard::_CreateAndAddActions()
     ui.mainToolBar->addSeparator();
 
 
+#ifndef _VIEWER
     // new items for line style and arrow selections
     _psbLineStyleCombo = new QComboBox();
     _psbLineStyleCombo->setFrame(false);
@@ -861,7 +862,7 @@ void FalconBoard::_CreateAndAddActions()
     _psbStartArrowCombo->setStyleSheet(toolBarComboBoxStyle);
     _psbStartArrowCombo->setEnabled(false);
     ui.mainToolBar->addWidget(_psbStartArrowCombo);
-
+#endif
                    // ------ TABs for open documents ------
     _pTabs = new QTabBar();
     ui.tabToolBar->addWidget(_pTabs);
@@ -1416,6 +1417,7 @@ void FalconBoard::_PrepareActionIcons()
 	ui.actionSave->setIcon(_ColoredIcon(_iconSave, cw,cb));
 	ui.action_Screenshot->setIcon(_ColoredIcon(_iconScreenShot, cw,cb));
 
+#ifndef _VIEWER
     int n = _psbLineStyleCombo->currentIndex();
     _psbLineStyleCombo->clear();
     _psbLineStyleCombo->addItem(_MakeLineIcon(Qt::SolidLine), QString());
@@ -1441,6 +1443,7 @@ void FalconBoard::_PrepareActionIcons()
     _psbStartArrowCombo->addItem(_MakeArrowIcon(arrowEndIn), QString());   // -<|
     __SetupComboForToolbar(_psbStartArrowCombo, ARROW_COMBO_WIDTH);
     _psbStartArrowCombo->setCurrentIndex(n);
+#endif
 }
 
 void FalconBoard::_SetupMode(ScreenMode mode)
@@ -2590,7 +2593,7 @@ void FalconBoard::SlotDisplaySnapshotterRunning(bool on)
     else
         _plblMsg->setText("");
 }
-
+#ifndef _VIEWER
 void FalconBoard::SlotGetArrowFlags(ArrowFlags& out)
 {
     out =   _psbEndArrowCombo->currentIndex();
@@ -2601,6 +2604,7 @@ void FalconBoard::SlotGetActAlpha(int& alpha)
 {
     alpha = _psbPenAlpha->value();
 }
+#endif
 
 void FalconBoard::on_actionShowPageGuides_triggered()
 {
