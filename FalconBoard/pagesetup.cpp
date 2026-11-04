@@ -25,6 +25,7 @@ int		PageParams::screenPageWidth = 1920; // width of page on screen in pixels - 
 int		PageParams::screenPageHeight = 1920 * 3508 / 2480;  // height of screen for selected paper size in pixels - for A4 (210mm x 297mm, 8.27 in x 11.7 in) with 300 dpi
 unsigned PageParams::flags;					// ORed from PrinterFlags (common.h)
 unsigned PageParams::pgPositionOnPage = 0;
+bool PageParams::leftOnly = true;			// only print left column?
 int PageParams::startPageNumber = 1;
 			// for PDF
 int		PageParams::pageSizeIndex;				// in page size combo box

@@ -61,62 +61,62 @@ Not enough memory?</source>
 <context>
     <name>FalconBoard</name>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="713"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="723"/>
         <source>%1...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="767"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="777"/>
         <source>Pen Width:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="778"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="788"/>
         <source> Alpha:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="792"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="802"/>
         <source>Grid size:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="815"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="825"/>
         <source>Select line style</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="829"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="839"/>
         <source>Allow arrows to straight lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="836"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="846"/>
         <source>Select left arrow type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="849"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="859"/>
         <source>Select right arrow type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="925"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="935"/>
         <source>Falconboard - Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="925"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="935"/>
         <source>Too many open files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1726"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1736"/>
         <source>C&amp;lear list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1825"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1835"/>
         <source>Automatic snapshot save not finished!
 Please save each changed files manually!
 
@@ -124,161 +124,161 @@ Aborting close.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1964"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1974"/>
         <source>Maximum mumber of TABs reached. Please close some TABs to proceed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1968"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1978"/>
         <source>Do you want to limit the editable area horizontally to the pixel width set in Page Setup?
  You may change this any time in &apos;Options/Limit Paper Width&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1982"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1992"/>
         <source>FalconBoard - Import</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2115"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2284"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2125"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2294"/>
         <source>Load Data</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2117"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2286"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2127"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2296"/>
         <source>FalconBoard files (*.mwb);;All files (*)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2160"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2170"/>
         <source>FalconBoard - Go to Page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2160"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2170"/>
         <source>Page:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2265"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2275"/>
         <source>FalconBoard - Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2266"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2276"/>
         <source>This file path name is already used for another open document.
 Please enter a different one</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2338"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2348"/>
         <source>Open source Whiteboard/blackboard application</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2340"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2350"/>
         <source>&lt;p&gt;© A. Sólyom (2020-22)&lt;/p&gt;&lt;br&gt;&lt;p&gt;https://github.com/solyoma/FalconBoard&lt;/p&gt;&lt;p&gt;Based on Qt&apos;s &lt;b&gt;Scribble&lt;/b&gt; example.&lt;/p&gt;&lt;p&gt;QuadTree code from &lt;b&gt;https://github.com/pvigier/Quadtree&lt;/b&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2579"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2589"/>
         <source>Background save in progress...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2603"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2613"/>
         <source>FalconBoard - settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2603"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2613"/>
         <source>Autocorrect tolerance in pixels</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="3013"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="3033"/>
         <source>export</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2056"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2066"/>
         <source>Maximum number of files reached, no new files can be loaded.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1155"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1165"/>
         <source>&lt;i&gt;%1&lt;/i&gt; have been modified.
 Do you want to save your changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2062"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2072"/>
         <source>Possibly too many files! 
 Only the first %1 valid, and not already loaded files will be loaded.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2212"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2222"/>
         <source>Please restart the program to change the language!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2253"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2323"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2263"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2333"/>
         <source>Save As</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2254"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2264"/>
         <source>FalconBoard Files (*.mwb);; All Files (*))</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2301"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2311"/>
         <source>Open Background Image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2325"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2335"/>
         <source>%1 Files (*.%2);;All Files (*)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2337"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2347"/>
         <source>About FalconBoard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2339"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2349"/>
         <source>&lt;p&gt;Version </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2540"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2550"/>
         <source>falconBoard - Grid spacing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2541"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2551"/>
         <source>Spacing in pixels:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="208"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="209"/>
         <source>print</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="390"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="391"/>
         <source>Do you want to save the document before %1?
 
 (You may set automatic save in the Options menu.)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="392"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="393"/>
         <source>FalconBoard - Question</source>
         <translation type="unfinished"></translation>
     </message>
@@ -346,708 +346,726 @@ Only the first %1 valid, and not already loaded files will be loaded.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="270"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="278"/>
         <source>&amp;Open...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="273"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="281"/>
         <source>Open</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="276"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="284"/>
         <source>Load FalconBoard data into the active tab</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="279"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="287"/>
         <source>Ctrl+O</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="288"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="296"/>
         <source>&amp;Save</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="291"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="299"/>
         <source>Save...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="294"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="302"/>
         <source>Save actual tab into file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="297"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="305"/>
         <source>Ctrl+S</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="306"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="314"/>
         <source>S&amp;ave As...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="309"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="317"/>
         <source>Save actual tab into file with a new name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="318"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="326"/>
         <source>E&amp;xit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="321"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="329"/>
         <source>Alt+X</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="336"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="344"/>
         <source>Blac&amp;k</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="339"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="347"/>
         <source>1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="351"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="359"/>
         <source>&amp;Red</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="354"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="362"/>
         <source>2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="366"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="374"/>
         <source>&amp;Green</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="369"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="377"/>
         <source>3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="381"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="389"/>
         <source>&amp;Blue</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="384"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="392"/>
         <source>4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="414"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="422"/>
         <source>6</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="429"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="437"/>
         <source>7</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="434"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="442"/>
         <source>?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="437"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="445"/>
         <source>F1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="442"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="450"/>
         <source>&amp;About</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="454"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="462"/>
         <source>&amp;Print...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="457"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="465"/>
         <source>Ctrl+P</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="462"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="470"/>
         <source>C&amp;lear Roll</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="465"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="473"/>
         <source>Clear whole Whiteboard except background image.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="468"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="476"/>
         <source>Ctrl+Del</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="480"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="488"/>
         <source>&amp;Eraser</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="483"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="491"/>
         <source>E</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="491"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="499"/>
         <source>&amp;Insert vertical space.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="494"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="502"/>
         <source>Insert vertical space.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="497"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="505"/>
         <source>F5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="509"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="517"/>
         <source>&amp;Undo</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="512"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="520"/>
         <source>Ctrl+Z</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="524"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="532"/>
         <source>Re&amp;do</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="527"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="535"/>
         <source>Ctrl+Y</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="532"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="540"/>
         <source>Clear Undo &amp;History</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="541"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="549"/>
         <source>&amp;New</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="544"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="552"/>
         <source>Clear whiteboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="547"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="555"/>
         <source>Ctrl+N</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="552"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="560"/>
         <source>Loa&amp;d Backgorund Image...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="555"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="563"/>
         <source>Load Background</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="558"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="566"/>
         <source>Load image as background</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="563"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="571"/>
         <source>Save &amp;Visible</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="566"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="574"/>
         <source>Save visible image (not the lines themselves)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="571"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="579"/>
         <source>Clear Bac&amp;kground</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="580"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="588"/>
         <source>&amp;Screenshot</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="583"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="591"/>
         <source>Create a snapshot of some part of the screen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="586"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="594"/>
         <source>F4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1031"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1042"/>
         <source>Auto corr&amp;ect tolerance...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1045"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1056"/>
         <source>Keep Changed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1048"/>
-        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Do not ask to save data, but&lt;/p&gt;&lt;p&gt;keep it for later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="600"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="608"/>
         <source>Automatic save of data at exit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="614"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="622"/>
         <source>Save background image at exit automatically</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="689"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="700"/>
         <source>&amp;System Colors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="697"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="708"/>
         <source>&amp;Dark</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="983"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="994"/>
         <source>Autosave Before Print/Export</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1018"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1029"/>
         <source>&amp;Light</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1026"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1037"/>
         <source>&amp;White</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1034"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1045"/>
         <source>Sets a limit in pixels to auto correct imperfect lines to perfect ones</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="399"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="407"/>
         <source>5</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="252"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="215"/>
+        <source>Paper</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="260"/>
         <source>toolBar</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="396"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="404"/>
         <source>&amp;Purple</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="411"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="419"/>
         <source>B&amp;rown</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="426"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="434"/>
         <source>Gra&amp;y</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="597"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="605"/>
         <source>Autosave Data</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="611"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="619"/>
         <source>Autosave Background Image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="622"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="630"/>
         <source>Vertical space...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="627"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="635"/>
         <source>Clear Visible &amp;Screen</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="630"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="638"/>
         <source>Clear Visible Screen. Anything left or right of visible screen remains visible.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="635"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="643"/>
         <source>Clear Visible Screen and &amp;Above</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="638"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="646"/>
         <source>Clear Visible Screen and Above. Only a visible screen wide vertical band is cleared.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="643"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="651"/>
         <source>Clear Visible Screen and &amp;Below</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="646"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="654"/>
         <source>Clear Visible Screen and Below.  Only a visible screen wide vertical band is cleared.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="651"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="659"/>
         <source>Pa&amp;ge Setup...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="659"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="670"/>
         <source>Show &amp;Page Guides</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="662"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="673"/>
         <source>Show Page Guides</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="667"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="678"/>
         <source>&amp;Export to Pdf ...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="670"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="681"/>
         <source>Export actual TAB to Pdf</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="675"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="686"/>
         <source>C&amp;lear List</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="678"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="689"/>
         <source>Clear List of prev. documents</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="705"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="716"/>
         <source>&amp;Black</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="713"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="724"/>
         <source>&amp;Show grid</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="721"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="732"/>
         <source>Fixed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="732"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="743"/>
         <source>Infinite</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="743"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="754"/>
         <source>&amp;Limited</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="748"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="759"/>
         <source>Grid Size...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="751"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="762"/>
         <source>Select spacing of grid lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="756"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="767"/>
         <source>New Tab</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="759"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="770"/>
         <source>Create a new, empty  document in a new TAB</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="767"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="778"/>
         <source>Screenshot &amp;transparency...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="770"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="781"/>
         <source>Select color which will be transparent on screenshots</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="775"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="786"/>
         <source>ide</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="783"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="794"/>
         <source>Rotate Left 9&amp;0°</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="786"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="797"/>
         <source>Rotates completely selected linesimages to the left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="797"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="808"/>
         <source>Rotate Right &amp;90°</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="800"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="811"/>
         <source>Rotates completely selected linesimages to the right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="808"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="819"/>
         <source>Flip &amp;Horizontal</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="811"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="822"/>
         <source>Flip completely selected lines/images horizontally</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="819"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="830"/>
         <source>Flip &amp;Vertical</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="822"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="833"/>
         <source>Flip completely selected lines/images vertically</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="830"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="841"/>
         <source>Draw an ellipse or a &amp;Circle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="833"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="844"/>
         <source>Right button to draw enclosing rectangle, Hold down Shift for a circle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="836"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="847"/>
         <source>C</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="844"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="855"/>
         <source>Draw a &amp;Rectangle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="847"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="858"/>
         <source>Right button to draw rectangle, Hold down Shift for a square</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="850"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="861"/>
         <source>R</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="858"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="869"/>
         <source>Rotate 1&amp;80°</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="861"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="872"/>
         <source>Rotates completely selected lines/images</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="866"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="877"/>
         <source>&amp;Go to page...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="869"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="880"/>
         <source>Go to page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="872"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="883"/>
         <source>Ctrl+G</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="877"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="888"/>
         <source>Apply Transparency For Loaded</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="882"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="893"/>
         <source>C&amp;lose</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="885"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="896"/>
         <source>Ctrl+F4</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="890"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="901"/>
         <source>Close All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="898"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="909"/>
         <source>Mark Center point of selection</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="901"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="912"/>
         <source>.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="909"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="920"/>
         <source>Draw a filled Ellipse or Circle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="912"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="923"/>
         <source>Shift+C</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="920"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="931"/>
         <source>Draw a Filled Rectangle</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="923"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="934"/>
         <source>Shift+R</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="931"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="942"/>
         <source>&apos;X&apos; to Center point of selection</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="934"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="945"/>
         <source>X</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="942"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="953"/>
         <source>Rotate...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="945"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="956"/>
         <source>F7</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="953"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="964"/>
         <source>Repeat rotation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="956"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="967"/>
         <source>Shift+F7</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="961"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="972"/>
         <source>&amp;Import image...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="964"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="975"/>
         <source>Import image to the screenshot list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="975"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="986"/>
         <source>Limit paper &amp;width</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="986"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="997"/>
         <source>If not checked asks if you want to save modified documents</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="991"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1002"/>
         <source>Append...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="994"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1005"/>
         <source>Append FalconBoard file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1002"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1013"/>
         <source>Allow m&amp;ultiple program instances</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1005"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1016"/>
         <source>When checked then a new instance of the program is run when you click on  an mwb file</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1010"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1021"/>
         <source>Define/&amp;change pen color schemes...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../FalconBoard/FalconBoard.ui" line="1059"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Do not ask to save data, but&lt;br/&gt;keep it for later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1070"/>
         <source>Show left margin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1081"/>
+        <source>Print left column onl&amp;y</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1084"/>
+        <source>When checked content to the right of the first
+column is saved, but not printed or exported as
+PDF. Otherwise horizontal pages are printed after 
+each other.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -1810,7 +1828,7 @@ Do you want to save the changes?</source>
 <context>
     <name>QApplication</name>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1019"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1029"/>
         <source>Save Visi&amp;ble As...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1836,7 +1854,7 @@ Do you want to save the changes?</source>
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../FalconBoard/myprinter.cpp" line="649"/>
+        <location filename="../FalconBoard/myprinter.cpp" line="651"/>
         <source>This option is not yet implemented</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1856,7 +1874,7 @@ Do you want to save the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="129"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="136"/>
         <source>Untitled</source>
         <translation type="unfinished"></translation>
     </message>

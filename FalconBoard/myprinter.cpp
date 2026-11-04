@@ -365,6 +365,8 @@ int MyPrinter::_CalcPages()
     for (int y = 0; y < maxY; y += PageParams::screenPageHeight, ++pgn.ny)
     {
         maxX = _pHist->RightMostInBand(QRectF(0, y, usedArea.width(), PageParams::screenPageHeight));
+        if(PageParams::leftOnly)
+			maxX = std::min(maxX, PageParams::screenPageWidth);  // limit to left column only   
         pgn.ClearList();
 
         // must "print" empty pages too

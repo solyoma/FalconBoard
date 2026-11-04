@@ -36,6 +36,7 @@ constexpr const char
 * GRID = "grid",		// grid visible?
 * PAGEGUIDES = "pageG",	// show page guides?
 * LIMITED = "limited",	// page width limited to visible screen / width
+* LEFTONLY = "leftOnly",	// print/export left column only
 * LASTDIR = "lastDir",	// last used folder path for documents
 * LASTPDFDIR = "lastPDFDir",	// last used folder path for PDF output
 // PEN COLORS			   defaults: (light,dark)

@@ -159,6 +159,7 @@ private slots:
 	void on_actionClearBackgroundImage_triggered();
 
 	void on_actionLimitPaperWidth_triggered();
+	void on_actionPrintLeftColumnOnly_triggered();
 
 	void on_actionDefinePenColors_triggered();
 

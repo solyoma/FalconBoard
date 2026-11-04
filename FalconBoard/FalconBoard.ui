@@ -220,11 +220,6 @@
      <addaction name="actionShowPageGuides"/>
      <addaction name="actionShowGrid"/>
     </widget>
-    <widget class="QMenu" name="menuType_Here">
-     <property name="title">
-      <string>Type Here</string>
-     </property>
-    </widget>
     <addaction name="menu_Mode"/>
     <addaction name="menuPaper"/>
     <addaction name="actionLeftMargin"/>
@@ -244,7 +239,6 @@
     <addaction name="separator"/>
     <addaction name="actionLanguages"/>
     <addaction name="separator"/>
-    <addaction name="menuType_Here"/>
    </widget>
    <addaction name="menu_File"/>
    <addaction name="menu_Edit"/>

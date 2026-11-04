@@ -27,6 +27,7 @@ struct PageParams
 	static unsigned pgPositionOnPage; //0-5: top-left, top-center, top-right, bottom-left, bottom-center, bottom-right
 	static int startPageNumber;	
 				// for print/PDF
+	static bool leftOnly;			// only print left column?
 	static int pageSizeIndex;		// in page size combo box
 	static QPageSize::PageSizeId paperSizeId; // set to myPageSizes[pageSizeIndex].pid
 	static int pdfDpiIndex;			// 0,1,2 -> dots/inch = (pdfDpi * 300 + 300)

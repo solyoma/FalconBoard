@@ -78,28 +78,35 @@ void FalconBoard::_RemoveMenus()
 
     // options menu
     pMenu = pMenuActions[3]->menu();    
-                                                    //19: language
-    pMenu->removeAction(pMenu->actions()[18]);      //18:    separator
-    pMenu->removeAction(pMenu->actions()[17]);      //17: Auto save background image
-    pMenu->removeAction(pMenu->actions()[16]);      //16: Auto save before print
-	pMenu->removeAction(pMenu->actions()[15]);      //15: Keep Changes
-    pMenu->removeAction(pMenu->actions()[14]);      //14: Auto save data
-                                                    //13: Allow multiple program instances
-                                                    //12:   separator
-    pMenu->removeAction(pMenu->actions()[11]);      //11: Load Background Image 
-    pMenu->removeAction(pMenu->actions()[10]);      //10:   separator
-    pMenu->removeAction(pMenu->actions()[9]);       // 9: Screenshot Transparency
-    pMenu->removeAction(pMenu->actions()[8]);       // 8: Define pen colors
-                                                    // 7:   separator
-    pMenu->removeAction(pMenu->actions()[6]);       // 6: Auto correct tolerance
-                                                    // 5: Show page guides
-    pMenu->removeAction(pMenu->actions()[4]);       // 4: grid options
-                                                    // 3: grid shown
+                                                    //17: language
+    pMenu->removeAction(pMenu->actions()[16]);      //16:    separator
+    pMenu->removeAction(pMenu->actions()[15]);      //15: Auto save background image
+    pMenu->removeAction(pMenu->actions()[14]);      //14: Auto save before print
+	pMenu->removeAction(pMenu->actions()[13]);      //13: Keep Changes
+    pMenu->removeAction(pMenu->actions()[12]);      //12: Auto save data
+                                                    //11: Allow multiple program instances
+                                                    //10:   separator
+    pMenu->removeAction(pMenu->actions()[9]);       // 9: Load Background Image 
+    pMenu->removeAction(pMenu->actions()[8]);       // 8:   separator
+    pMenu->removeAction(pMenu->actions()[7]);       // 7: Screenshot Transparency
+    pMenu->removeAction(pMenu->actions()[6]);       // 6: grid options
+    pMenu->removeAction(pMenu->actions()[5]);       // 5: Define pen colors
+                                                    // 4:   separator
+    pMenu->removeAction(pMenu->actions()[3]);       // 3: Auto correct tolerance
                                                     // 2: show left margin
-    pMenu->removeAction(pMenu->actions()[1]);       // 1: limit paper width
+    pMenu->removeAction(pMenu->actions()[1]);       // 1: Paper
                                                     // 0: mode
 
-
+	// options/Paper menu
+	pMenu = pMenu->actions()[1]->menu();
+    //                                              // 4: grid shown
+                                                    // 3: Show page guides
+                                                    // 2:   separator
+                                                    // 1: print left column only
+    pMenu->removeAction(pMenu->actions()[0]);       // 0: limit paper width
+    // 
+    // 
+    // 
     //ui.actionLoadBackground->setVisible(false);
     //ui.actionScreenshotTransparency->setVisible(false);
 
@@ -317,8 +324,10 @@ void FalconBoard::RestoreState()
     b = s->value(LIMITED, true).toBool();
     ui.actionLimitPaperWidth->setChecked(b);    // default: checked
 #ifndef _VIEWER
+    ui.actionPrintLeftColumnOnly->setChecked(PageParams::leftOnly);    // default: checked
     _drawArea->SetLimitedPage(b);
 #endif
+    PageParams::leftOnly = s->value(LEFTONLY, true).toBool();
 
     MyPrinterData data;
     _drawArea->SetMyPrinterData(data);
@@ -508,6 +517,7 @@ void FalconBoard::SaveState()
     s->setValue(SHOWLEFTMARGIN, ui.actionLeftMargin->isChecked());
     s->setValue(PAGEGUIDES, ui.actionShowPageGuides->isChecked() ? 1 : 0);
     s->setValue(LIMITED, ui.actionLimitPaperWidth->isChecked());
+    s->setValue(LEFTONLY, ui.actionPrintLeftColumnOnly->isChecked());
 #ifndef _VIEWER
     s->setValue(AUTOCORRECT_LIMIT, _drawArea->AutoCorrectLimit());
     //globalDrawColors.ToSettings(s);   // no restore on start
@@ -2792,6 +2802,16 @@ void FalconBoard::on_actionLimitPaperWidth_triggered()
     _drawArea->SetLimitedPage(b);
 
     --_busy;
+}
+
+void FalconBoard::on_actionPrintLeftColumnOnly_triggered()
+{
+    if (_busy)
+        return;
+    ++_busy;
+    PageParams::leftOnly = ui.actionPrintLeftColumnOnly->isChecked();
+
+	--_busy;
 }
 
 void FalconBoard::on_actionDefinePenColors_triggered()

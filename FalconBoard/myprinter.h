@@ -57,7 +57,7 @@ public:
     {
         return _printAreaInDots;
     }
-    QRectF PrintAreaInDotsWhenMargins(bool useMargins, bool useGutter)
+    QRectF PrintAreaInDotsWhenMargins(bool useMargins, bool useGutter) const
     {
         QRectF r = PrintAreaInDots();
         if (useMargins)
@@ -68,7 +68,7 @@ public:
         return r;
     }
 
-    int  ConvertToDots(qreal inches)   // using _dpi
+    int  ConvertToDots(qreal inches) const  // using _dpi
     {
         return inches * _dpi;
     }

@@ -74,63 +74,63 @@ Not enough memory?</source>
 <context>
     <name>FalconBoard</name>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="713"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="723"/>
         <source>%1...</source>
         <translation>%1...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="767"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="777"/>
         <source>Pen Width:</source>
         <translation>Toll vastagság:</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="778"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="788"/>
         <source> Alpha:</source>
         <translation> Alfa:</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="792"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="802"/>
         <source>Grid size:</source>
         <translation>Rács mérete:</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="815"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="825"/>
         <source>Select line style</source>
         <translation>Vonal stílus kiválasztása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="829"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="839"/>
         <source>Allow arrows to straight lines</source>
         <translation>Egyenes vonalokra a nyíl rajzolás engedélyezett</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="836"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="846"/>
         <source>Select left arrow type</source>
         <translation>Bal nyílhegy kiválasztása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="849"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="859"/>
         <source>Select right arrow type</source>
         <translation>Jobb nyílhegy kiválasztása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="925"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="935"/>
         <source>Falconboard - Warning</source>
         <translation>FalconBoard - Figyelmeztetés</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="925"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="935"/>
         <source>Too many open files</source>
         <translation>Túl sok fájl - nem tudok többet megnyitni</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1155"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1165"/>
         <source>&lt;i&gt;%1&lt;/i&gt; have been modified.
 Do you want to save your changes?</source>
         <translation>&lt;i&gt;%1&lt;/i&gt; megváltozott. Elmentsem a változásokat?</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1726"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1736"/>
         <source>C&amp;lear list</source>
         <translation>Lista &amp;Törlése</translation>
     </message>
@@ -144,7 +144,7 @@ Kérlek mentsed el a változásokat!
 A program bezárása elhalasztva.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1964"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1974"/>
         <source>Maximum mumber of TABs reached. Please close some TABs to proceed.</source>
         <translation>Ennél több dokumentumot nem lehet megnyitva. Zárj be egyet a folytatáshoz.</translation>
     </message>
@@ -155,7 +155,7 @@ A program bezárása elhalasztva.</translation>
  Ezt bármikor megváltoztathatod a &lt;i&gt;Lehetőségek/Lapszélesség korlátozása&lt;/i&gt; menüben.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1825"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1835"/>
         <source>Automatic snapshot save not finished!
 Please save each changed files manually!
 
@@ -165,88 +165,88 @@ Kérlek mentsed el a változásokat!
 A program bezárása elhalasztva.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1968"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1978"/>
         <source>Do you want to limit the editable area horizontally to the pixel width set in Page Setup?
  You may change this any time in &apos;Options/Limit Paper Width&apos;</source>
         <translation>Lekorlátozzam a lap vízszintes méretét a&apos; Lapbeállítás&apos; menüben megadott szélességre?
 Ezt bármikor megváltoztathatod a &apos;Lehetőségek/Lapszélesség korlátozása&apos;  menüben</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1982"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1992"/>
         <source>FalconBoard - Import</source>
         <translation>FalconBoard - Importálás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2056"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2066"/>
         <source>Maximum number of files reached, no new files can be loaded.</source>
         <translation>Ennél több dokumentumot nem lehet megnyitva. Zárj be egyet a folytatáshoz.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2062"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2072"/>
         <source>Possibly too many files! 
 Only the first %1 valid, and not already loaded files will be loaded.</source>
         <translation>Valószínűleg túl sok fájlt próbáltál megnyitni! Csak az első %1 darab még nem betöltött fájlt lehet betölteni.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2115"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2284"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2125"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2294"/>
         <source>Load Data</source>
         <translation>Adatok betöltése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2117"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2286"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2127"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2296"/>
         <source>FalconBoard files (*.mwb);;All files (*)</source>
         <translation>FalconBoard fájl (*.mwb);;Minden fájl (*)</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2160"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2170"/>
         <source>FalconBoard - Go to Page</source>
         <translation>FalconBoard - Ugrás adott oldalra</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2160"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2170"/>
         <source>Page:</source>
         <translation>Oldal:</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2266"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2276"/>
         <source>This file path name is already used for another open document.
 Please enter a different one</source>
         <translation>Egy ilyen elérési útvonalú fájl már szerepel a megnyitottak között\nVálassz egy másik nevet légy szíves</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2338"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2348"/>
         <source>Open source Whiteboard/blackboard application</source>
         <translation>Nyilt forráskódú tantermi tábla alkalmazás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2340"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2350"/>
         <source>&lt;p&gt;© A. Sólyom (2020-22)&lt;/p&gt;&lt;br&gt;&lt;p&gt;https://github.com/solyoma/FalconBoard&lt;/p&gt;&lt;p&gt;Based on Qt&apos;s &lt;b&gt;Scribble&lt;/b&gt; example.&lt;/p&gt;&lt;p&gt;QuadTree code from &lt;b&gt;https://github.com/pvigier/Quadtree&lt;/b&gt;</source>
         <translation>&lt;p&gt;© A. Sólyom (2020-22)&lt;/p&gt;&lt;br&gt;&lt;p&gt;https://github.com/solyoma/FalconBoard&lt;/p&gt;&lt;p&gt;A Qt &lt;b&gt;Scribble&lt;/b&gt; példaprogramon alapul.&lt;/p&gt;&lt;p&gt;A QuadTree kódot innen vettem:&lt;b&gt;https://github.com/pvigier/Quadtree&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2579"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2589"/>
         <source>Background save in progress...</source>
         <translation>Mentés a háttérben...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2603"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2613"/>
         <source>FalconBoard - settings</source>
         <translation>FalconBoard - auto javítás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2603"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2613"/>
         <source>Autocorrect tolerance in pixels</source>
         <translation>Automatikus korrekciók toleranciája  pixelben</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="3013"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="3033"/>
         <source>export</source>
         <translation>export</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2265"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2275"/>
         <source>FalconBoard - Warning</source>
         <oldsource>FalconG - Warning</oldsource>
         <translation>FalconBoard - Figyelmeztetés</translation>
@@ -261,38 +261,38 @@ Kérlek mentsed el a változásokat!
 A program bezárása elhalasztva.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2212"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2222"/>
         <source>Please restart the program to change the language!</source>
         <translation>Indítsd újra programot a nyelvváltáshoz!</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2253"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2323"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2263"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2333"/>
         <source>Save As</source>
         <translation>Mentés másként</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2254"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2264"/>
         <source>FalconBoard Files (*.mwb);; All Files (*))</source>
         <translation>FalconBoard fájlok (*.mwb);; Mindenl Fájl (*))</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2301"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2311"/>
         <source>Open Background Image</source>
         <translation>Háttérkép megnyitása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2325"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2335"/>
         <source>%1 Files (*.%2);;All Files (*)</source>
         <translation>%1 Fájlok (*.%2);;Mindenl Fájl (*)</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2337"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2347"/>
         <source>About FalconBoard</source>
         <translation>FalconBoard - Névjegy</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2339"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2349"/>
         <source>&lt;p&gt;Version </source>
         <translation>&lt;p&gt;Verzió </translation>
     </message>
@@ -301,22 +301,22 @@ A program bezárása elhalasztva.</translation>
         <translation type="obsolete">&lt;p&gt;© A. Sólyom (2020-21)&lt;/p&gt;&lt;br&gt;&lt;p&gt;https://github.com/solyoma/FalconBoard&lt;/p&gt;&lt;p&gt;A Qt &lt;b&gt;Scribble&lt;/b&gt; példaprogramon alapul.&lt;/p&gt; {2020)?}</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2540"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2550"/>
         <source>falconBoard - Grid spacing</source>
         <translation>FalconBoard - rácsméret</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2541"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2551"/>
         <source>Spacing in pixels:</source>
         <translation>A távolság pixelben:</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="208"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="209"/>
         <source>print</source>
         <translation>nyomtatás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="390"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="391"/>
         <source>Do you want to save the document before %1?
 
 (You may set automatic save in the Options menu.)</source>
@@ -324,7 +324,7 @@ A program bezárása elhalasztva.</translation>
 (Az Opciók menüben beállíthatod az automatikus mentést.)</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="392"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="393"/>
         <source>FalconBoard - Question</source>
         <translation>FalconBoard - kérdés</translation>
     </message>
@@ -395,12 +395,12 @@ A program bezárása elhalasztva.</translation>
         <translation>Nyelv</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="270"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="278"/>
         <source>&amp;Open...</source>
         <translation>&amp;Megnyitás...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="273"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="281"/>
         <source>Open</source>
         <translation>Megnyitás</translation>
     </message>
@@ -414,97 +414,102 @@ A program bezárása elhalasztva.</translation>
         <translation>Rács beállításai</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="252"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="215"/>
+        <source>Paper</source>
+        <translation>Papír</translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="260"/>
         <source>toolBar</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="276"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="284"/>
         <source>Load FalconBoard data into the active tab</source>
         <translation>Falconboard fájl betöltése az ajtív dokumentumba</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="279"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="287"/>
         <source>Ctrl+O</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="288"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="296"/>
         <source>&amp;Save</source>
         <translation>Menté&amp;s</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="291"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="299"/>
         <source>Save...</source>
         <translation>Mentés...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="294"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="302"/>
         <source>Save actual tab into file</source>
         <translation>Aktuális fül elmentése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="297"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="305"/>
         <source>Ctrl+S</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="306"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="314"/>
         <source>S&amp;ave As...</source>
         <translation>Mentés máské&amp;nt...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="309"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="317"/>
         <source>Save actual tab into file with a new name</source>
         <translation>Aktuális fül mentése más néven</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="318"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="326"/>
         <source>E&amp;xit</source>
         <translation>&amp;Kilépés</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="321"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="329"/>
         <source>Alt+X</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="336"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="344"/>
         <source>Blac&amp;k</source>
         <translation>&amp;Fekete</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="339"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="347"/>
         <source>1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="351"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="359"/>
         <source>&amp;Red</source>
         <translation>&amp;Piros</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="354"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="362"/>
         <source>2</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="366"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="374"/>
         <source>&amp;Green</source>
         <translation>&amp;Zöld</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="369"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="377"/>
         <source>3</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="381"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="389"/>
         <source>&amp;Blue</source>
         <translation>&amp;Kék</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="384"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="392"/>
         <source>4</source>
         <translation></translation>
     </message>
@@ -517,7 +522,7 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">&amp;6-ik toll szín</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="414"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="422"/>
         <source>6</source>
         <translation>6</translation>
     </message>
@@ -526,177 +531,176 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">&amp;7-ik toll szín</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="429"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="437"/>
         <source>7</source>
         <translation>7</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="434"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="442"/>
         <source>?</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="437"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="445"/>
         <source>F1</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="442"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="450"/>
         <source>&amp;About</source>
         <translation>Név&amp;jegy</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="454"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="462"/>
         <source>&amp;Print...</source>
         <translation>N&amp;yomtatás...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="457"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="465"/>
         <source>Ctrl+P</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="462"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="470"/>
         <source>C&amp;lear Roll</source>
         <translation>Teker&amp;cs törlése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="465"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="473"/>
         <source>Clear whole Whiteboard except background image.</source>
         <translation>Minden törlése, kivéve a háttérképet.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="468"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="476"/>
         <source>Ctrl+Del</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="480"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="488"/>
         <source>&amp;Eraser</source>
         <translation>Ra&amp;dir</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="483"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="491"/>
         <source>E</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="491"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="499"/>
         <source>&amp;Insert vertical space.</source>
         <translation>Fü&amp;ggőleges tér beszúrása.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="494"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="502"/>
         <source>Insert vertical space.</source>
         <translation>Függőleges tér beszúrása.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="497"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="505"/>
         <source>F5</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="509"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="517"/>
         <source>&amp;Undo</source>
         <translation>&amp;Visszavonás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="512"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="520"/>
         <source>Ctrl+Z</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="524"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="532"/>
         <source>Re&amp;do</source>
         <translation>&amp;Ujra</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="527"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="535"/>
         <source>Ctrl+Y</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="532"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="540"/>
         <source>Clear Undo &amp;History</source>
         <translation>Szerkesztési &amp;történet elvetése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="541"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="549"/>
         <source>&amp;New</source>
         <translation>Ú&amp;j</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="544"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="552"/>
         <source>Clear whiteboard</source>
         <translation>Minden törlése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="547"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="555"/>
         <source>Ctrl+N</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="552"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="560"/>
         <source>Loa&amp;d Backgorund Image...</source>
         <translation>Háttérkép &amp;betöltése...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="555"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="563"/>
         <source>Load Background</source>
         <translation>Háttérkép betöltése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="558"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="566"/>
         <source>Load image as background</source>
         <translation>Kp betöltése a háttérbe</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="563"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="571"/>
         <source>Save &amp;Visible</source>
         <translation>&amp;Láthatók  elmentése képként</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="566"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="574"/>
         <source>Save visible image (not the lines themselves)</source>
         <translation>maguk a vonalak nem lesznek elmentve</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="571"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="579"/>
         <source>Clear Bac&amp;kground</source>
         <translation>Háttér &amp;törlése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="580"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="588"/>
         <source>&amp;Screenshot</source>
         <translation>Képernyő&amp;fotó</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="583"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="591"/>
         <source>Create a snapshot of some part of the screen</source>
         <translation>A képernyő egy részének &quot;lefényképezése&quot;</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="586"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="594"/>
         <source>F4</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1031"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1042"/>
         <source>Auto corr&amp;ect tolerance...</source>
         <translation>Automatikus &amp;vonal tolerancia...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1045"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1056"/>
         <source>Keep Changed</source>
         <translation>Változások megtartása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1048"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Do not ask to save data, but&lt;/p&gt;&lt;p&gt;keep it for later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ne kérdezz az adatmentésre, hanem&lt;/p&gt;&lt;p&gt;csak tartsd meg a változásokat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Ne kérdezz az adatmentésre, hanem&lt;/p&gt;&lt;p&gt;csak tartsd meg a változásokat.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1059"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1070"/>
         <source>Show left margin</source>
         <translation>Bal margó látható</translation>
     </message>
@@ -705,7 +709,7 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">Adatok automatikus mentése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="600"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="608"/>
         <source>Automatic save of data at exit</source>
         <translation>amikor a programot bezárjuk</translation>
     </message>
@@ -714,27 +718,27 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">Háttérkép automatikus elmentése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="614"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="622"/>
         <source>Save background image at exit automatically</source>
         <translation>amikor a programot bezárjuk</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="689"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="700"/>
         <source>&amp;System Colors</source>
         <translation>&amp;Rendszerszínek</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="697"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="708"/>
         <source>&amp;Dark</source>
         <translation>&amp;Sötét mód</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1018"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1029"/>
         <source>&amp;Light</source>
         <translation>&amp;Világos mód</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1026"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1037"/>
         <source>&amp;White</source>
         <translation>&amp;Fehér mód</translation>
     </message>
@@ -743,7 +747,7 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">Automatikus javítás...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1034"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1045"/>
         <source>Sets a limit in pixels to auto correct imperfect lines to perfect ones</source>
         <translation>Nem tökéletes vonalak automatikus javításának toleranciája. Pixelben adott érték</translation>
     </message>
@@ -752,87 +756,87 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">&amp;Sárga</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="399"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="407"/>
         <source>5</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="597"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="605"/>
         <source>Autosave Data</source>
         <translation>Automatikus adatmentés</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="611"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="619"/>
         <source>Autosave Background Image</source>
         <translation>Háttérkép automatikus mentése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="622"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="630"/>
         <source>Vertical space...</source>
         <translation>Függőleges terület...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="627"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="635"/>
         <source>Clear Visible &amp;Screen</source>
         <translation>Látható képterület törlése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="630"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="638"/>
         <source>Clear Visible Screen. Anything left or right of visible screen remains visible.</source>
         <translation>balra és jobbra minden megmarad</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="635"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="643"/>
         <source>Clear Visible Screen and &amp;Above</source>
         <translation>Látható képterület és a felette levők törlése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="638"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="646"/>
         <source>Clear Visible Screen and Above. Only a visible screen wide vertical band is cleared.</source>
         <translation>Csak a látható képernyőnek megfelelő sávot törli.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="643"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="651"/>
         <source>Clear Visible Screen and &amp;Below</source>
         <translation>Látható képterület és alatta levők törlése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="646"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="654"/>
         <source>Clear Visible Screen and Below.  Only a visible screen wide vertical band is cleared.</source>
         <translation>Csak a látható képernyőnek megfelelő sávot törli.</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="651"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="659"/>
         <source>Pa&amp;ge Setup...</source>
         <translation>Lap&amp;beállítás...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="659"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="670"/>
         <source>Show &amp;Page Guides</source>
         <translation>Laphatárok &amp;mutatása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="662"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="673"/>
         <source>Show Page Guides</source>
         <translation>Laphatárok mutatása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="667"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="678"/>
         <source>&amp;Export to Pdf ...</source>
         <translation>PDF &amp;Exportálás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="670"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="681"/>
         <source>Export actual TAB to Pdf</source>
         <translation>Az aktuális fül exportálása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="675"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="686"/>
         <source>C&amp;lear List</source>
         <translation>Eőzmények &amp;Törlése</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="678"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="689"/>
         <source>Clear List of prev. documents</source>
         <translation>Előzmények törlése</translation>
     </message>
@@ -849,52 +853,52 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">Fekete mód</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="713"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="724"/>
         <source>&amp;Show grid</source>
         <translation>Rács lát&amp;ható</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="836"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="847"/>
         <source>C</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="850"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="861"/>
         <source>R</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="901"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="912"/>
         <source>.</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="912"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="923"/>
         <source>Shift+C</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="923"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="934"/>
         <source>Shift+R</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="934"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="945"/>
         <source>X</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="983"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="994"/>
         <source>Autosave Before Print/Export</source>
         <translation>Automatikus mentés nyomtatás/export előtt</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1002"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1013"/>
         <source>Allow m&amp;ultiple program instances</source>
         <translation>A program  több pé&amp;ldányban futhat</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1010"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1021"/>
         <source>Define/&amp;change pen color schemes...</source>
         <translation>Tollszín definiálás és &amp;csere...</translation>
     </message>
@@ -903,251 +907,269 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">Lát&amp;ható</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="396"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="404"/>
         <source>&amp;Purple</source>
         <translation>&amp;Bíbor</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="411"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="419"/>
         <source>B&amp;rown</source>
         <translation>Bar&amp;na</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="426"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="434"/>
         <source>Gra&amp;y</source>
         <translation>Szü&amp;rke</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="705"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="716"/>
         <source>&amp;Black</source>
         <translation>&amp;Fekete</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="721"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="732"/>
         <source>Fixed</source>
         <translation>Rögzített</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="732"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="743"/>
         <source>Infinite</source>
         <translation>Végtelen</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="743"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="754"/>
         <source>&amp;Limited</source>
         <translation>&amp;Korlátozott</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="748"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="759"/>
         <source>Grid Size...</source>
         <translation>Rács mérete...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="751"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="762"/>
         <source>Select spacing of grid lines</source>
         <translation>Válaszd ki a méretet</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="756"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="767"/>
         <source>New Tab</source>
         <translation>Új fül</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="759"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="770"/>
         <source>Create a new, empty  document in a new TAB</source>
         <translation>Egy új üres dokumentum létrehozása egy új fülön</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="767"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="778"/>
         <source>Screenshot &amp;transparency...</source>
         <translation>Képernyőfotó á&amp;tlátszóság...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="770"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="781"/>
         <source>Select color which will be transparent on screenshots</source>
         <translation>Az itt kiválasztott szín átlátszó lesz a &quot;papiron&quot;</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="775"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="786"/>
         <source>ide</source>
         <translation>???</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="783"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="794"/>
         <source>Rotate Left 9&amp;0°</source>
         <translation>Forgatás 9&amp;0°-al balra</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="786"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="797"/>
         <source>Rotates completely selected linesimages to the left</source>
         <translation>Teljesen kiválasztott vonalak és képek forgatása balra</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="797"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="808"/>
         <source>Rotate Right &amp;90°</source>
         <translation>Forgatás &amp;90°-al jobbra</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="800"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="811"/>
         <source>Rotates completely selected linesimages to the right</source>
         <translation>Teljesen kiválasztott vonalak és képek forgatása jobbra</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="808"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="819"/>
         <source>Flip &amp;Horizontal</source>
         <translation>&amp;Vízszintes tükrözés</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="811"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="822"/>
         <source>Flip completely selected lines/images horizontally</source>
         <translation>Kiválasztott vonalak/képektükrözése vízszintesen</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="819"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="830"/>
         <source>Flip &amp;Vertical</source>
         <translation>&amp;Függőleges tükrözés</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="822"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="833"/>
         <source>Flip completely selected lines/images vertically</source>
         <translation>Kiválasztott vonalak/képektükrözése függőlegesen</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="830"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="841"/>
         <source>Draw an ellipse or a &amp;Circle</source>
         <translation>&amp;Ellipszis, vagy kör</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="833"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="844"/>
         <source>Right button to draw enclosing rectangle, Hold down Shift for a circle</source>
         <translation>Válassz ki egy téglalap, vagy négyzet alakú területet. Ebbe fogja berajzolni a kört/ellipszist</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="844"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="855"/>
         <source>Draw a &amp;Rectangle</source>
         <translation>&amp;Téglalap</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="847"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="858"/>
         <source>Right button to draw rectangle, Hold down Shift for a square</source>
         <translation>Válassz ki egy téglalap, vagy négyzet alakú területet</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="858"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="869"/>
         <source>Rotate 1&amp;80°</source>
         <translation>Forgatás 18&amp;0°-al</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="861"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="872"/>
         <source>Rotates completely selected lines/images</source>
         <translation>Teljesen kiválasztott vonalak és képek forgatása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="866"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="877"/>
         <source>&amp;Go to page...</source>
         <translation>&amp;Oldalra ugrás...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="869"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="880"/>
         <source>Go to page</source>
         <translation>Oldalra ugrás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="872"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="883"/>
         <source>Ctrl+G</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="877"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="888"/>
         <source>Apply Transparency For Loaded</source>
         <translation>Az átlátszóságot a már betöltött képekre is alkalmazd</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="882"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="893"/>
         <source>C&amp;lose</source>
         <translation>Be&amp;zárás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="885"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="896"/>
         <source>Ctrl+F4</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="890"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="901"/>
         <source>Close All</source>
         <translation>Mindegyik bezárása</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="898"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="909"/>
         <source>Mark Center point of selection</source>
         <translation>Pont a kiválasztás középpontjába</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="909"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="920"/>
         <source>Draw a filled Ellipse or Circle</source>
         <translation>Beszínezett  Ellipszis, vagy kör</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="920"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="931"/>
         <source>Draw a Filled Rectangle</source>
         <translation>Beszínezett Téglalap</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="931"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="942"/>
         <source>&apos;X&apos; to Center point of selection</source>
         <translation>&apos;X&apos; a kiválasztás középpontjába</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="942"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="953"/>
         <source>Rotate...</source>
         <translation>Forgatás...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="945"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="956"/>
         <source>F7</source>
         <translation>F7</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="953"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="964"/>
         <source>Repeat rotation</source>
         <translation>Ismételt forgatás</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="956"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="967"/>
         <source>Shift+F7</source>
         <translation>Shift+F7</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="961"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="972"/>
         <source>&amp;Import image...</source>
         <translation>&amp;Kép beolvasása...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="964"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="975"/>
         <source>Import image to the screenshot list</source>
         <translation>Kép importálása a képernyőfotó listára</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="975"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="986"/>
         <source>Limit paper &amp;width</source>
         <translation>Laps&amp;zélesség korlátozása</translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1059"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Do not ask to save data, but&lt;br/&gt;keep it for later.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation>Ne kérdezzen rá, de tartsa meg a változtatásokat későbbre</translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1081"/>
+        <source>Print left column onl&amp;y</source>
+        <translation>Csak a baloldali oszlop n&amp;yomtatása</translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1084"/>
+        <source>When checked content to the right of the first
+column is saved, but not printed or exported as
+PDF. Otherwise horizontal pages are printed after 
+each other.</source>
+        <translation>Ha be van jelölve csak a baloldali sávot nyoimtatjaki /exportálja  PDF-be, de a többit is elmenti.</translation>
     </message>
     <message>
         <source>Auto Save Before Print/Export</source>
         <translation type="vanished">Automatikus mentés nyomtatás/export előtt</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="986"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="997"/>
         <source>If not checked asks if you want to save modified documents</source>
         <translation>Ha nincs bejelölve a program mindig rákérdez ha a dokumentum megváltozott</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="991"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1002"/>
         <source>Append...</source>
         <translation>Hozzáadás...</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="994"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1005"/>
         <source>Append FalconBoard file</source>
         <translation>Egy falconBoard adatfájl hozzáadása az aktív adatokhoz</translation>
     </message>
@@ -1156,7 +1178,7 @@ A program bezárása elhalasztva.</translation>
         <translation type="vanished">A program  több példányban futhat</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.ui" line="1005"/>
+        <location filename="../FalconBoard/FalconBoard.ui" line="1016"/>
         <source>When checked then a new instance of the program is run when you click on  an mwb file</source>
         <translation>Amikor be van jelölve ha rákattintassz e egy mwb fájlra a program egy új példánya indul el. 
 Egyébként a fájl a már futó peogramba töltődik be</translation>
@@ -2089,7 +2111,7 @@ El akarod menteni a változtatásokat?</translation>
 <context>
     <name>QApplication</name>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1019"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1029"/>
         <source>Save Visi&amp;ble As...</source>
         <translation>&amp;Látható mentése más néven...</translation>
     </message>
@@ -2197,7 +2219,7 @@ El akarod menteni a változtatásokat?</translation>
         <translation type="vanished">FalconBoard - Figyelmeztetés</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/myprinter.cpp" line="649"/>
+        <location filename="../FalconBoard/myprinter.cpp" line="651"/>
         <source>This option is not yet implemented</source>
         <translation>Ez a lehetőség még nem működik</translation>
     </message>
@@ -2217,7 +2239,7 @@ El akarod menteni a változtatásokat?</translation>
         <translation>FalconBoard Megjelenítő</translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="129"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="136"/>
         <source>Untitled</source>
         <translation>Új fájl</translation>
     </message>
