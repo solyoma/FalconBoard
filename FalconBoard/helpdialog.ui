@@ -434,6 +434,24 @@
        </item>
       </layout>
      </widget>
+     <widget class="QWidget" name="tabPrint">
+      <attribute name="title">
+       <string>Print and Export</string>
+      </attribute>
+      <widget class="QLabel" name="label_21">
+       <property name="geometry">
+        <rect>
+         <x>23</x>
+         <y>28</y>
+         <width>816</width>
+         <height>305</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Setting page limits&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Usually when you set the page width you don't want to exceed it. Two sub-menus of menu &lt;span style=&quot; font-weight:600;&quot;&gt;Paper&lt;/span&gt; (which is a sub-menu under &lt;span style=&quot; font-weight:600;&quot;&gt;Options&lt;/span&gt;) helps you with that. &lt;/p&gt;&lt;p&gt;Selecting &lt;span style=&quot; font-weight:600;&quot;&gt;Limit paper width &lt;/span&gt;limits horizontal scrolling, but does not stop you to write outside the page if the screen is wider than your page.&lt;br/&gt;If checked, &lt;span style=&quot; font-weight:600;&quot;&gt;Print left column only&lt;/span&gt; will not print any material outside the leftmost page. &lt;br/&gt;Using that is en excellent way to make notes for yourself on the page, which won't be printed out.&lt;/p&gt;&lt;p&gt;If this latter wasn't checked then pages in your document are printed out in the following order: the leftmost page is always printed out first, &lt;br/&gt;followed by all the other pages horizontally, then the printing continues with the next page vertically.&lt;br/&gt;This is perfect if your printer can't print wide enough and you want to create wide prints.&lt;/p&gt;&lt;p align=&quot;center&quot;&gt;These work not only for print but also for PDF exports.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic;&quot;&gt;Warning!&lt;/span&gt;&lt;br/&gt;If you change the page orientation it may include parts of the document that were not ment to be printed or loose part of it in print.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+      </widget>
+     </widget>
     </widget>
    </item>
    <item>

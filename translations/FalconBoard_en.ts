@@ -81,42 +81,42 @@ Not enough memory?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="825"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="826"/>
         <source>Select line style</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="839"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="840"/>
         <source>Allow arrows to straight lines</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="846"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="847"/>
         <source>Select left arrow type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="859"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="860"/>
         <source>Select right arrow type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="935"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="936"/>
         <source>Falconboard - Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="935"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="936"/>
         <source>Too many open files</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1736"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1739"/>
         <source>C&amp;lear list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1835"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1838"/>
         <source>Automatic snapshot save not finished!
 Please save each changed files manually!
 
@@ -124,161 +124,161 @@ Aborting close.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1974"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1977"/>
         <source>Maximum mumber of TABs reached. Please close some TABs to proceed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1978"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1981"/>
         <source>Do you want to limit the editable area horizontally to the pixel width set in Page Setup?
  You may change this any time in &apos;Options/Limit Paper Width&apos;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1992"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1995"/>
         <source>FalconBoard - Import</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2125"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2294"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2128"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2297"/>
         <source>Load Data</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2127"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2296"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2130"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2299"/>
         <source>FalconBoard files (*.mwb);;All files (*)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2170"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2173"/>
         <source>FalconBoard - Go to Page</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2170"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2173"/>
         <source>Page:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2275"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2278"/>
         <source>FalconBoard - Warning</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2276"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2279"/>
         <source>This file path name is already used for another open document.
 Please enter a different one</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2348"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2351"/>
         <source>Open source Whiteboard/blackboard application</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2350"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2353"/>
         <source>&lt;p&gt;© A. Sólyom (2020-22)&lt;/p&gt;&lt;br&gt;&lt;p&gt;https://github.com/solyoma/FalconBoard&lt;/p&gt;&lt;p&gt;Based on Qt&apos;s &lt;b&gt;Scribble&lt;/b&gt; example.&lt;/p&gt;&lt;p&gt;QuadTree code from &lt;b&gt;https://github.com/pvigier/Quadtree&lt;/b&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2589"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2592"/>
         <source>Background save in progress...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2613"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2617"/>
         <source>FalconBoard - settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2613"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2617"/>
         <source>Autocorrect tolerance in pixels</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="3033"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="3037"/>
         <source>export</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2066"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2069"/>
         <source>Maximum number of files reached, no new files can be loaded.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1165"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1166"/>
         <source>&lt;i&gt;%1&lt;/i&gt; have been modified.
 Do you want to save your changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2072"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2075"/>
         <source>Possibly too many files! 
 Only the first %1 valid, and not already loaded files will be loaded.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2222"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2225"/>
         <source>Please restart the program to change the language!</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2263"/>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2333"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2266"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2336"/>
         <source>Save As</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2264"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2267"/>
         <source>FalconBoard Files (*.mwb);; All Files (*))</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2311"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2314"/>
         <source>Open Background Image</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2335"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2338"/>
         <source>%1 Files (*.%2);;All Files (*)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2347"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2350"/>
         <source>About FalconBoard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2349"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2352"/>
         <source>&lt;p&gt;Version </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2550"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2553"/>
         <source>falconBoard - Grid spacing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="2551"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="2554"/>
         <source>Spacing in pixels:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="209"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="211"/>
         <source>print</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="391"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="394"/>
         <source>Do you want to save the document before %1?
 
 (You may set automatic save in the Options menu.)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/FalconBoard.h" line="393"/>
+        <location filename="../FalconBoard/FalconBoard.h" line="396"/>
         <source>FalconBoard - Question</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1138,7 +1138,17 @@ each other.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/helpdialog.ui" line="462"/>
+        <location filename="../FalconBoard/helpdialog.ui" line="439"/>
+        <source>Print and Export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/helpdialog.ui" line="451"/>
+        <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:12pt; font-weight:600;&quot;&gt;Setting page limits&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;Usually when you set the page width you don&apos;t want to exceed it. Two sub-menus of menu &lt;span style=&quot; font-weight:600;&quot;&gt;Paper&lt;/span&gt; (which is a sub-menu under &lt;span style=&quot; font-weight:600;&quot;&gt;Options&lt;/span&gt;) helps you with that. &lt;/p&gt;&lt;p&gt;Selecting &lt;span style=&quot; font-weight:600;&quot;&gt;Limit paper width &lt;/span&gt;limits horizontal scrolling, but does not stop you to write outside the page if the screen is wider than your page.&lt;br/&gt;If checked, &lt;span style=&quot; font-weight:600;&quot;&gt;Print left column only&lt;/span&gt; will not print any material outside the leftmost page. &lt;br/&gt;Using that is en excellent way to make notes for yourself on the page, which won&apos;t be printed out.&lt;/p&gt;&lt;p&gt;If this latter wasn&apos;t checked then pages in your document are printed out in the following order: the leftmost page is always printed out first, &lt;br/&gt;followed by all the other pages horizontally, then the printing continues with the next page vertically.&lt;br/&gt;This is perfect if your printer can&apos;t print wide enough and you want to create wide prints.&lt;/p&gt;&lt;p align=&quot;center&quot;&gt;These work not only for print but also for PDF exports.&lt;/p&gt;&lt;p&gt;&lt;span style=&quot; font-style:italic;&quot;&gt;Warning!&lt;/span&gt;&lt;br/&gt;If you change the page orientation it may include parts of the document that were not ment to be printed or loose part of it in print.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../FalconBoard/helpdialog.ui" line="480"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Drawing commands only work in the full program and &lt;/span&gt;&lt;span style=&quot; font-weight:600; font-style:italic;&quot;&gt;don&apos;t work&lt;/span&gt;&lt;span style=&quot; font-weight:600;&quot;&gt; in a &lt;/span&gt;&lt;span style=&quot; font-weight:600; font-style:italic;&quot;&gt;Viewer&lt;/span&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1203,7 +1213,7 @@ each other.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../FalconBoard/helpdialog.ui" line="485"/>
+        <location filename="../FalconBoard/helpdialog.ui" line="503"/>
         <source>Cancel</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1828,7 +1838,7 @@ Do you want to save the changes?</source>
 <context>
     <name>QApplication</name>
     <message>
-        <location filename="../FalconBoard/FalconBoard.cpp" line="1029"/>
+        <location filename="../FalconBoard/FalconBoard.cpp" line="1030"/>
         <source>Save Visi&amp;ble As...</source>
         <translation type="unfinished"></translation>
     </message>
