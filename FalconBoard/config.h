@@ -8,8 +8,8 @@ constexpr int DRAWABLE_ZORDER_BASE = 10000000;  // zOrder for all images is belo
 const qint32 MAGIC_ID = 0x53414d57; // "SAMW" - little endian 
 									// MW: for "My Whiteboard", original name of the program
 									// !! MODIFY this and Save() for big endian processors!
-const qint32 MAGIC_VERSION = 0x56030201; // V 03.02.10	 - 2026.11.4.
-const QString sVersion = "3.2.1";
+const qint32 MAGIC_VERSION = 0x56030202; // V 03.02.02	 - 2026.11.29.
+const QString sVersion = "3.2.2";
 
 // names in configuration
 
