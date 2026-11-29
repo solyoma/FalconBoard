@@ -373,10 +373,10 @@ private:
 
 	void _LoadFiles(QStringList fileNames);
 	void _SaveLastDirectory(QString fileName);
-	bool IsOverwritable() const
+	bool IsAnEmptyTab() const
 	{
 		bool bOverwritable = pHistory->Name().isEmpty() &&
-			!pHistory->IsModified();
+			!pHistory->IsModified() && !pHistory->LastSavedAsSnapshot();
 		return bOverwritable;
 	}
 	bool _LoadData(int index = -1);	// into the index-th history (-1: current)

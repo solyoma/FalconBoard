@@ -5,6 +5,43 @@
 #include <QEvent>
 class MyPointerEvent : public QEvent
 {
+	class MyMouseEvent :public QMouseEvent	// wrapper for Qt5
+	{
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
+	public:
+		QPointF globalPosition() const
+		{
+			return QPointF(globalPos() );
+		} 
+#endif
+	};
+	class MyTabletEvent :public QTabletEvent	// wrapper for Qt5
+	{
+	public:
+		typedef QTabletEvent::PointerType PointerType;
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
+		enum MyPointerType { 
+			UnknownPointer = QTabletEvent::UnknownPointer, 
+			Pen=QTabletEvent::Pen, 
+			Cursor = QTabletEvent::Cursor, Eraser = QTabletEvent::Eraser };
+
+		QPointF globalPosition() const
+		{
+			return QPointF(globalPos() );
+		} 
+#else
+		enum MyPointerType { 
+			UnknownPointer = QPointingDevice::Unknown, 
+			Pen = QPointingDevice::Pen, 
+			Cursor = QPointingDevice::Cursor, 
+			Eraser = QPointingDevice::Eraser };
+
+		PointerType pointerType() const
+		{
+			return QTabletEvent::pointerType();
+		}
+#endif
+	};
 public:
 	QEvent* pevent;
 	bool fromPen = false;
@@ -14,17 +51,17 @@ public:
 	QPoint pos;
 	QPoint globalPos;
 	qreal pressure = 1.0;	// always maximum for mouse
-	QTabletEvent::PointerType pointerT = QTabletEvent::UnknownPointer;
+	MyTabletEvent::PointerType pointerT = MyTabletEvent::PointerType::UnknownPointer;
 
 	MyPointerEvent(bool fromPen, QEvent* pevent) : QEvent(pevent->type()), pevent(pevent), fromPen(fromPen)
 	{
-		QMouseEvent* pme;
+		MyMouseEvent* pme;
 		QWheelEvent* pwe;
 		QTabletEvent* ptble;
 
 		if (fromPen)
 		{
-			ptble = dynamic_cast<QTabletEvent*>(pevent);
+			ptble = static_cast<QTabletEvent*>(pevent);
 			pos = ptble->pos();
 			globalPos = ptble->globalPos();
 			button = ptble->button();
@@ -37,7 +74,7 @@ public:
 		{
 			if (pevent->type() == QEvent::Wheel)
 			{
-				pwe = dynamic_cast<QWheelEvent*>(pevent);
+				pwe = static_cast<QWheelEvent*>(pevent);
 				buttons = pwe->buttons();
 				pos = pwe->position().toPoint();
 				globalPos = pwe->globalPosition().toPoint();
@@ -45,9 +82,10 @@ public:
 			}
 			else
 			{
-				pme = dynamic_cast<QMouseEvent*>(pevent);
+				pme = static_cast<MyMouseEvent*>(pevent);
 				pos = pme->pos();
-				globalPos = pme->globalPos();
+
+				globalPos = pme->globalPosition().toPoint();
 				button = pme->button();
 				buttons = pme->buttons();
 				mods = pme->modifiers();

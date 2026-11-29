@@ -149,7 +149,11 @@ QBitmap MyCreateMaskFromColor(QPixmap& pixmap, QColor color, qreal fuzzyness, Qt
 {
 	QImage img = pixmap.toImage();
 
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
 	qreal hc, sc, lc;
+#else
+	float hc, sc, lc, ac;
+#endif
 
 	// DEBUG
 	//QColor red = "red", green="green", blue="blue",mix = "#ffffff";
@@ -163,7 +167,11 @@ QBitmap MyCreateMaskFromColor(QPixmap& pixmap, QColor color, qreal fuzzyness, Qt
 
 	auto SameColor = [&](QColor clr) // clr is hsl
 	{
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
 		qreal h, s, l;
+#else
+		float h, s, l, a;
+#endif
 		clr.getHslF(&h, &s, &l);
 		return qAbs(h - hc) <= fuzzyness && qAbs(s - sc) <= fuzzyness && qAbs(l - lc) <= fuzzyness;
 	};

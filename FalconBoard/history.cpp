@@ -1637,7 +1637,7 @@ void History::_NameFromTmpData(QString &nameOfSnapshot)
  *-------------------------------------------------------*/
 int History::Load(quint32& version_loaded, bool force, int fromY)
 {
-	(void)SnapshotName(false);	// generate new name
+	(void)SnapshotName(false);	// generate new name or return the name of the snapshot
 	QString fname = _lastSavedAsSnapshot ? SnapshotName(true)+".dat" : _fileName;
 
 	if (fname.isEmpty())

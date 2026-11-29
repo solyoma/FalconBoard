@@ -529,6 +529,8 @@ QString FBSettings::Name()
 QSettings* FBSettings::Open()
 {
     _ps = new QSettings(Name(), QSettings::IniFormat);
+#if QT_VERSION < QT_VERSION_CHECK(6, 0, 0)
     _ps->setIniCodec("UTF-8");
+#endif
     return _ps;
 }

@@ -2062,7 +2062,7 @@ void FalconBoard::_LoadFiles(QStringList names)
     if (!names.isEmpty())
     {
         QString lastName;
-        int nLimit = MAX_NUMBER_OF_TABS - (_pTabs->count() - (IsOverwritable() ? 1 : 0));
+        int nLimit = MAX_NUMBER_OF_TABS - (_pTabs->count() - (IsAnEmptyTab() ? 1 : 0));
         if (_pTabs->count() == MAX_NUMBER_OF_TABS)
         {
             QMessageBox::warning(this, FB_WARNING,
@@ -2093,7 +2093,7 @@ void FalconBoard::_LoadFiles(QStringList names)
             else
             {
                 n = _pTabs->currentIndex();
-                if (!IsOverwritable())
+                if (!IsAnEmptyTab())
                     n = _AddNewTab(fileName, bLast);   // sets current tab and adds history item and set it to current too
                 else
                     pHistory->SetName(fileName,true);
@@ -2133,7 +2133,7 @@ void FalconBoard::on_actionLoad_triggered()
 
     _SaveLastDirectory(fileName);
     //int n = _pTabs->currentIndex();
-    if (IsOverwritable())
+    if (IsAnEmptyTab())
     {
         pHistory->SetName(fileName,true);
         _SetTabText(-1, fileName);
@@ -2189,7 +2189,7 @@ void FalconBoard::_sa_actionRecentFile_triggered(int which)
         // viewer: open in new tab unless this is the first one
         // and no file has been opened yet
 
-    bool bOverwritable = IsOverwritable();
+    bool bOverwritable = IsAnEmptyTab();
     QString fileName = _recentList[which];     // can't be reference: recent list changes in loaddata
     _SaveLastDirectory(fileName);
     bool res = true;
@@ -2399,7 +2399,7 @@ void FalconBoard::SlotForAddNewTab(QString name)
 	if (_listenNoMore)
 		return;
     name = QDir::fromNativeSeparators(name);
-    bool bOverwritable = IsOverwritable();
+    bool bOverwritable = IsAnEmptyTab();
     if (bOverwritable)  // then load into current tab 
     {
         pHistory->SetName(name, true);
